@@ -3,6 +3,7 @@
 
 ### **Creating code chunks for Python(#365 days challenge).**
 "If you don't get ideas, steal and make it yours :-) " -Anurag Pandey
+
 Main inspiration is from [105 STL Alogrithms in less than a hour](https://www.youtube.com/watch?v=2olsGf6JIkU)
 by Jonathan Boccara. Idea is to find the Python equivalent of the different algorithms presented here.
  
